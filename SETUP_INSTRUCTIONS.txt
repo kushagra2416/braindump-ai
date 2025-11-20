@@ -1,0 +1,44 @@
+BrainDump - AI Mind Organizer
+==============================
+
+SETUP INSTRUCTIONS:
+
+1. Get Your Gemini API Key:
+   - Go to https://makersuite.google.com/app/apikey
+   - Create a new API key (it's free!)
+   - Copy the API key
+
+2. Configure Your API Key:
+   - Open the file: .env.local
+   - Replace "your_gemini_api_key_here" with your actual API key
+   - Save the file
+
+3. Run the Application:
+   - Open terminal in this directory
+   - Run: npm run dev
+   - Open browser to: http://localhost:3000
+
+4. Start Using BrainDump:
+   - Type your messy thoughts (at least 10 words)
+   - Click "Organize My Mind" to get AI analysis
+   - Explore themes, tasks, emotions, and insights!
+
+FEATURES:
+✓ AI-powered thought organization
+✓ Theme clustering & task extraction
+✓ Emotion analysis with intensity
+✓ Hidden intentions detection
+✓ Mind map visualization
+✓ Mood trend tracking over time
+✓ "Rewrite My Thoughts" feature
+✓ History tracking (localStorage)
+✓ Beautiful glassmorphism UI
+✓ Smooth animations
+
+TROUBLESHOOTING:
+- If analysis fails, check your API key in .env.local
+- Make sure you have internet connection
+- Write at least 10 words for better analysis
+- Clear browser cache if UI looks broken
+
+Enjoy organizing your mind! 🧠✨
